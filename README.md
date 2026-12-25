@@ -60,7 +60,7 @@ npm install
 npm test
 ```
 
-They need Google Chrome. Set `CHROME` if it isn't at `/usr/bin/google-chrome`. `tour.cjs` and `notch.cjs` photograph every screen, and `webkit.sh` does it in Safari's engine on Linux.
+They need Google Chrome. Set `CHROME` if it isn't at `/usr/bin/google-chrome`. `mend.cjs` keeps old bugs from coming back. `tour.cjs` and `notch.cjs` photograph every screen, and `webkit.sh` does it in Safari's engine on Linux.
 
 ## Credits
 
