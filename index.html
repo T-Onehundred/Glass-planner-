@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,viewport-fit=cover">
+<title>Glass planner</title>
+<meta name="description" content="A day planner in clear glass. Six small things pour into a star, and all six turn it gold.">
+<meta name="theme-color" content="#5c9fe6" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#2b2662" media="(prefers-color-scheme:dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Planner">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/planner.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header class="top"><div>
+  <button class="ava g thick" id="ava" aria-label="Settings" aria-haspopup="dialog"></button>
+  <form class="find g thick" id="find" role="search">
+    <input id="q" type="search" placeholder="Find anything" aria-label="Search your planner" tabindex="-1" autocomplete="off" autocorrect="off" enterkeyhint="search">
+    <button type="button" id="findBtn" aria-label="Search" aria-expanded="false"></button>
+  </form>
+</div></header>
+<div class="hits" id="hits"><div class="g" role="listbox" aria-label="Results"></div></div>
+<main class="wrap">
+  <section class="view" id="v-home" aria-label="Home"></section>
+  <section class="view" id="v-plan" aria-label="Plan"></section>
+  <section class="view" id="v-health" aria-label="Health"></section>
+  <section class="view" id="v-training" aria-label="Training"></section>
+</main>
+<nav class="nav" aria-label="Sections"><div>
+  <div class="bar g thick" id="bar"></div>
+  <button class="orb" id="orb" aria-label="Log something" aria-haspopup="menu"></button>
+</div></nav>
+<div class="toast g" id="toast" role="status"><span></span><button></button></div>
+<noscript><p style="position:relative;padding:40vh 24px;text-align:center">The planner needs JavaScript to run.</p></noscript>
+<!-- plain scripts, in order. No build step: edit a file, refresh, done -->
+<script src="js/icons.js"></script>
+<script src="js/spring.js"></script>
+<script src="js/map.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/app.js"></script>
+<script src="js/screens.js"></script>
+<script src="js/mine.js"></script>
+<script src="js/start.js"></script>
+</body>
+</html>
