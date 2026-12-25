@@ -1,5 +1,5 @@
 /* ================= your own planner: making it, changing it, keeping it safe ================= */
-const VERSION='1.0.0';
+const VERSION='1.0.1';
 const isIOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const installed=()=>!!navigator.standalone||matchMedia('(display-mode:standalone)').matches;
 let installer=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();installer=e;if(shown==='home'&&S.mine&&!open)refreshCard()});addEventListener('appinstalled',()=>{installer=null;refreshCard()});

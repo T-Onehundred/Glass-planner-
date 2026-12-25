@@ -48,6 +48,8 @@ Plain HTML, CSS and JavaScript, loaded in this order:
 
 **Every time you change something, raise the version** in both `sw.js` and `js/mine.js`. That is what makes phones offer the Update button. The two numbers must match, and any new file goes in the list in `sw.js`.
 
+The icon is drawn by `tools/icon.py`, which says how to run it at the top.
+
 To run it on a computer: `python3 -m http.server`, then open `http://localhost:8000`.
 
 ## Tests

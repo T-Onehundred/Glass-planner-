@@ -1,6 +1,6 @@
 /* Keeps the whole planner on the phone, so it opens with no signal.
    Change VERSION here and in js/mine.js together: that is what tells phones there is a new one. */
-const VERSION='1.0.0',CACHE='glass-planner-'+VERSION;
+const VERSION='1.0.1',CACHE='glass-planner-'+VERSION;
 const FILES=['./','index.html','manifest.webmanifest','css/planner.css','fonts/fraunces.woff2','fonts/fraunces-italic.woff2','fonts/figtree.woff2','js/icons.js','js/spring.js','js/map.js','js/glass.js','js/app.js','js/screens.js','js/mine.js','js/start.js','img/icon-180.png','img/icon-192.png','img/icon-512.png','img/icon-mask-512.png'];
 const fill=()=>caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'}))));
 self.addEventListener('install',e=>e.waitUntil(fill()));
