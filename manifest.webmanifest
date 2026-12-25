@@ -2,7 +2,6 @@
   "name": "Glass planner",
   "short_name": "Planner",
   "description": "A day planner in clear glass. Six small things pour into a star, and all six turn it gold.",
-  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

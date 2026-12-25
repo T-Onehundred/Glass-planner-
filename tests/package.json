@@ -2,7 +2,7 @@
   "name": "glass-planner-tests",
   "private": true,
   "scripts": {
-    "test": "node own.cjs && node touch.cjs && node time.cjs && node edge.cjs"
+    "test": "node own.cjs && node touch.cjs && node time.cjs && node edge.cjs && node mend.cjs"
   },
   "devDependencies": {
     "playwright-core": "^1.40.0"
